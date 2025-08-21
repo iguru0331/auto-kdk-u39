@@ -1,0 +1,10 @@
+{
+    "include": [
+        {
+            "keyboard": "us39_",
+            "keymap": "vial",
+            "target": "uf2",
+            "name": "us39__vial"
+        }
+    ]
+}
